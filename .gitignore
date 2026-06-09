@@ -1,0 +1,100 @@
+# Environment
+.env
+*.env
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+trading.log
+nohup.out
+
+# Backups
+*_backup_*.db
+*.bak
+
+# Temporary files
+*.tmp
+.cache/
+
+# Claude temp files
+.claude/
+.claude-flow/data/
+.claude-flow/logs/
+
+# Large data files (keep structure, not data)
+poly_data_sync/markets.csv
+poly_data_sync/processed/*.csv
+poly_data_sync/goldsky/*.csv.xz
+polymarket_historical_data/*.parquet
+
+# Obsidian vault (synced separately)
+obsidian-vault/
+
+# Test results
+*_backtest_*.json
+quick_backtest_*.json
+simple_backtest_*.json
+backtest_reports/
+
+# Temporary charts and cache
+charts_temp/
+scraper_cache/
+
+# ML models (too large, retrain locally)
+*.pkl
+pattern_mining_model.*
+
+# Test/debug scripts (not production)
+test_*.py
+check_*.py
+force_*.py
+find_*.py
+optimize_*.py
+fix_*.py
+clean_*.py
+update_*.py
+setup_api_keys.py

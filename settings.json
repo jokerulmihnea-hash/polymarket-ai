@@ -1,0 +1,18 @@
+{
+  "confidence_threshold": 40,
+  "max_bet_percent": 15,
+  "min_bet_percent": 0.3,
+  "min_edge": 0.001,
+  "devils_advocate_threshold": 75,
+  "agent_weights": {
+    "news": 1.0,
+    "stats": 1.0,
+    "memory": 1.0,
+    "devils_advocate": 1.0
+  },
+  "last_updated": "2026-06-03T00:00:59.382500",
+  "total_adjustments": 11,
+  "claude_active": true,
+  "learning_mode": true,
+  "comment": "LEARNING MODE ACTIVE: Optimized for more trades (confidence 40%, min_edge 0.1%, 20 markets/cycle)"
+}
